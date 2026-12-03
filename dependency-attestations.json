@@ -379,7 +379,7 @@
       "commit": "35e08215151fc8254d8e1397e25beece4907dfb7"
     },
     "word-wrap@1.2.5": null,
-    "ws@8.21.1": null,
+    "ws@8.23.1": null,
     "yocto-queue@0.1.0": null
   }
 }
